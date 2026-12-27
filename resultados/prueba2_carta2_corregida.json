@@ -1,0 +1,33 @@
+{
+ "semilla": 20330002,
+ "grupos": 209,
+ "M3_acuerdo": 0.64,
+ "M3_n": 100,
+ "M3_barajadas_max": 0.36,
+ "M3_barajadas_mediana": 0.11,
+ "M1_cobertura": 0.962,
+ "M2_parejas": 0.638,
+ "M2_n": 47,
+ "M2_barajadas_max": 0.3404255319148936,
+ "M2_barajadas_mediana": 0.06382978723404255,
+ "fuera_del_descifrado": [
+  "dal",
+  "lal",
+  "ma",
+  "mod",
+  "nul",
+  "pag",
+  "ped",
+  "pil",
+  "reg",
+  "suf",
+  "vom",
+  "vu",
+  "vuc",
+  "vum",
+  "xof",
+  "zif"
+ ],
+ "superada": true,
+ "refutada": false
+}

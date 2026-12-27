@@ -8,13 +8,21 @@ Estudio histórico y lingüístico de dos cartas del embajador de Carlos V en Ve
 - Los grupos de código ya dan castellano seguido. Las letras sueltas todavía no, porque la transcripción v1 junta signos parecidos (por ejemplo, la «g» de *r* y la de *l*).
 - La carta 1 es del 1 de septiembre de **1524** (fecha del f. 2r y contenido del claro). Texto en claro transcrito; lectura provisional de la cifra hecha.
 - Lectura de edición v1 de la cifra: unos quince renglones de 45 seguros; las «g» no se separan a la vista con estas fotos, se decide por el sentido.
-- Falta: la carta 2 (6 de mayo de 1524); mejorar el resto de la carta 1 (mejores imágenes o una persona experta).
+- **Carta 2: tiene descifrado de la época y la clave de 1522 lo reproduce** (prueba 2, superada; acuerdo 0,64).
+- Falta: mejorar el resto de la carta 1 (una persona experta; las imágenes del PDF ya son las originales de la BNE). Después, avisar a Cyphersolver y a la BNE.
 
 ## Las cartas
 
 - **Carta 1.** Venecia, 1 de septiembre. Cuatro imágenes: f. 1r (cuatro renglones en claro y 20 de cifra), f. 1v (25 renglones de cifra y después texto en claro), f. 2r (texto en claro, fecha y firma) y el sobrescrito.
   - **El año es 1524, no 1523.** La fecha del f. 2r dice «setiembre de [mil quinientos] xxiiij» (vista ampliada; la última cifra se lee iiij). El texto en claro lo confirma: la muerte de la reina de Francia (Claudia murió en julio de 1524), «los aparejos que su rey había hecho ya contra el ejército de V. Md. y de monsieur de Borbón» (Borbón entró en Provenza en el verano de 1524) y la «restitución» que se negociaba con Venecia para el infante don Fernando. La nota de archivo «1523» del f. 1r está equivocada; la ficha de la BNE acierta (inferido con fuerza).
-- **Carta 2.** Venecia, 6 de mayo de 1524, cinco imágenes. Sin mirar.
+- **Carta 2.** Venecia, 6 de mayo de 1524 («a vj de mayo de [mil quinientos] xxiiij»). Cinco imágenes:
+  - f. 1r: claro y once renglones de cifra;
+  - f. 1v: siete renglones de cifra y claro;
+  - f. 2r: final y firma;
+  - f. 2r de la hoja aparte: **descifrado de la época**, de otra mano, «Al Rey. De Alonso Sánchez de vj de mayo 1524. A Claro …» (el «B Claro» está vacío);
+  - el sobrescrito.
+
+  Las primeras líneas del f. 1r son un calco de la tinta del f. 1v (inferido).
 
 ## Lo que dice la carta 1 (lectura provisional, 2026-12-27)
 
@@ -118,3 +126,50 @@ Con esto, el final de la cifra (c1.31-c1.45) se deja leer a trozos. Es una lectu
 - Un solo lector, que conocía las etiquetas de la clave al copiar. Eso puede inflar M1; M2 se apoya menos en ello, porque compara la clave verdadera con claves barajadas sobre la misma transcripción.
 - Las imágenes del PDF son pequeñas: unos 1.000 píxeles de ancho por página.
 - Las letras sueltas se copiaron con etiquetas aproximadas y no cuentan en las medidas.
+
+### Prueba 2 · La clave de 1522 frente al descifrado de la época de la carta 2 (2026-12-27)
+
+- **Scripts:** `analisis/prueba_descifrado_epoca.py` (sellado); repetición corregida en `analisis/prueba_descifrado_epoca_corregida.py`.
+- **Semilla:** 20330002.
+- **Orden:**
+  1. descifrado de la época transcrito (`resultados/descifrado_epoca_carta2.txt`);
+  2. predicción sellada (commit 58337d5);
+  3. cifra transcrita y fijada (c9ba612);
+  4. medida.
+- **Resultados:** `resultados/prueba2_calibracion.json`, `resultados/prueba2_carta2.json` y `resultados/prueba2_carta2_corregida.json`.
+- **Predicción sellada:** `resultados/prueba2_prediccion.json`.
+
+**Antes de mirar.**
+- **La medida (M3):** fracción de grupos de código con valor en la clave cuyas palabras están todas en el descifrado de la época.
+- **Superada** si M3 ≥ 0,60 y supera a las 200 claves barajadas. **Refutada** si M3 < 0,40 o si no pasa de su mediana.
+- **Calibración:**
+
+  | Control | Acuerdo M3 | Mejor barajada | Mediana barajadas |
+  |:---|:---:|:---:|:---:|
+  | Positivo: el descifrado de la época, cifrado con la clave | 1,00 | 0,56 | 0,11 |
+  | Negativo: códigos al azar | 0,10 | — | — |
+
+- **Sesgo posible:** el lector había visto el descifrado antes de copiar la cifra. Por eso solo se miden grupos de código.
+
+**Resultado: superada.**
+
+| Medida | Sellado | Corregido | Umbral |
+|:---|:---:|:---:|:---:|
+| M3, acuerdo con el descifrado de la época | 0,634 | 0,640 | 0,60 y > mejor barajada (0,36) |
+| M1, cobertura de la clave | 0,944 | 0,962 | 0,60 |
+| M2, parejas de palabras del *Quijote* | 0,638 | 0,638 | > mejor barajada (0,34) |
+
+- **La corrección.** El script sellado no quitaba bien las palabras en claro escritas entre corchetes. Se colaron unas trece y una de ellas («con») contaba como código. La repetición las quita y la conclusión no cambia.
+- **La lectura mecánica** (`resultados/lectura_provisional_v2_carta2.txt`) sigue casi palabra por palabra al descifrado de la época:
+  > que el proveedor de los de esta república haz[ían] algun[a dificultad en] proceder … con el exército pareciendo … era fuera de lo que son obligados; fui con los de esta república sobre ello, me dixeron que … el proveedor era con[cordado] … que por beneficio de la empresa … que procediesse juntamente … verdad es que haviendo[le] alguno señalado de entrar en Francia … pero que uno … alojamiento … hasta ver que harían los enemigos … y demás desto que no se bolviessen hasta haver enteramente cobrado … del estado de Milán.
+
+**Valores nuevos o confirmados** (inferido; confirmados por el descifrado de la época):
+- `suf` = «has(ta)»;
+- `ho` = «que»;
+- `nuf` = «no»;
+- el signo «4» vale *n* en ha·r·i·a·n y en mie·n·to, como el t4 de las notas de Cyphersolver;
+- el par «∂b ∂n» que abre algunos tramos parece nulo.
+
+**Límite.**
+- Un solo lector, que conocía la clave y el descifrado.
+- La carta 2 ya estaba leída en su época, así que no aporta texto nuevo. Aporta otra cosa: es la prueba más fuerte de que la clave de 1522 vale también para las cartas de 1524. Eso da peso a la lectura de la carta 1, que no tiene descifrado.
