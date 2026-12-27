@@ -6,7 +6,8 @@ Estudio histórico y lingüístico de dos cartas del embajador de Carlos V en Ve
 
 - **La clave de Sánchez de 1522, reconstruida por Cyphersolver, lee la carta 1 sin cambiar nada** (prueba 1, superada). Esta carta no se usó para hacer la clave.
 - Los grupos de código ya dan castellano seguido. Las letras sueltas todavía no, porque la transcripción v1 junta signos parecidos (por ejemplo, la «g» de *r* y la de *l*).
-- Falta: una segunda pasada que separe esos signos; la lectura seguida; la carta 2 (6 de mayo de 1524); fijar el año de la carta 1.
+- La carta 1 es del 1 de septiembre de **1524** (fecha del f. 2r y contenido del claro). Texto en claro transcrito; lectura provisional de la cifra hecha.
+- Falta: la transcripción v2 que separe esos signos; la lectura seguida; la carta 2 (6 de mayo de 1524).
 
 ## Las cartas
 
@@ -22,7 +23,7 @@ Estudio histórico y lingüístico de dos cartas del embajador de Carlos V en Ve
 - **En el f. 2r:**
   - el virrey le ha dado el dinero que Venecia prestó para pagar a los alemanes;
   - Sánchez negocia que se entregue al procurador del infante, a cuenta de la restitución;
-  - ha llegado el obispo de Gurk, embajador del infante, camino de Roma para dar la obediencia al papa.
+  - ha llegado «un Balbus, obispo de Gurça», embajador del infante (Girolamo Balbi, obispo de Gurk desde 1523; identificación inferida), camino de Roma para dar la obediencia al papa.
 
 **La cifra** (`resultados/lectura_provisional_carta1.txt`, aplicación mecánica, sin revisar).
 - **Lo que se ve, solo con los códigos:**
