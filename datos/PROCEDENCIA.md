@@ -25,3 +25,12 @@ Imágenes (anchura × altura, JPEG): carta 1: p1 1027×1446, p2 1987×1437, p3 1
 | `key_codes.tsv` | 8.681 | `faf3c02009ed7d50e111320a4d124b80c2b5e82aa960796b8c519e0130ec36eb` |
 | `sign_table_forms.tsv` | 1.021 | `22f05c07dc8a4450cb8c037fc07cc929af5d69b922461eaa03d2ce78c8b3d41c` |
 | `NOTES.md` | 106.102 | `f0a9d70b8c563a802a9bd7c753e0251128631a21d88c84b081c95594b736caaf` |
+
+## Textos de referencia (copiados del proyecto CartaRoma1573 el 2026-12-27)
+
+No van al repositorio (`datos/` es lista blanca); se obtienen así:
+
+| Archivo | Origen | Derechos | SHA-256 |
+|:---|:---|:---:|:---|
+| `datos/referencia/pg2000_es_quijote.txt` | Proyecto Gutenberg, libro 2000 (*Don Quijote*), texto plano UTF-8 | Dominio público | 8a3738c6… |
+| `datos/referencia/control_guzman_1572_entrelineas.txt` | Descifrado de la época entre líneas de la carta de Guzmán de Silva, BNE Mss/783, f. 259r-v, transcrito en el proyecto de la carta de Roma de 1573 | CC BY 4.0 | f7c7c0ee… |
