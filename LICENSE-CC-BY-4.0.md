@@ -23,3 +23,5 @@ credit, link to the licence and indicate if changes were made. Suggested credit:
   https://bnedigital.bne.es/bd/es/card?id=96dbbaf0-f5b9-43f1-aaf8-6f1d35c6fdc2. The library states that the work is in the public domain and
   offers its images under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the Biblioteca Nacional de España when you
   reuse them.
+- **Portraits.** The files in `docs/img/retratos/` come from Wikimedia Commons, cropped and reduced, and are not covered by the
+  licence above. Each one keeps its own status, given in the portrait credits of the README files. All of them are in the public domain.
