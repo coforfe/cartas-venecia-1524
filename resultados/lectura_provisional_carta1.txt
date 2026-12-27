@@ -1,0 +1,47 @@
+# Lectura provisional y mecánica de la cifra de la carta 1 con la clave de 1522 de Cyphersolver, sin cambios.
+# MAYÚSCULAS = código de la clave; [..] = letras sueltas con valor aproximado (la v1 no separa signos parecidos); «..» = código sin valor.
+c1.01  [pa] [po] [re] QUE [raoo] [r] [a] [cc] LO[s] DE ESTA [re] PUBLICA QUE [po] OCCORIE [ooe]
+c1.02  «LO» EN PROMETI «YEB» DE ENBIA[r] [per] [so] [pea] SU[r] [c] AL CON [oos]
+c1.03  [xo] «VEF» [i] EN [po] [e] [xta] SE [pvrere] [ron] EN CON «LO» [e]
+c1.04  [aovr] QUE SE DE OCCORIE [ooc] MI[r] [vr] MUCHO DE NO ENBIA[r] [pae]
+c1.05  [s] OS EMBAXA DO [r] ES QUE SE [raooa] MAS EN [rvc] [re] [ce] [r]
+c1.06  [a] LO[s] SUYOS [r] DA [r] [r] ES MAS [re] [pvpa] [xaoo] [n] DE LA QUE
+c1.07  [xe] [re] [xaooae] DE MAS DE SE [r] [per] DI DO [poo] DO LO
+c1.08  QUE EN EL [p] OS SE [po] [eaoo] [c] [r] SE [r] PLATICA DA [vc] NO [pv]
+c1.09  DI EN DO [peee] [r] SE DELLO[s] CON [taooae] [xc] «NOF» [r]
+c1.10  [a] [be] [xar] [on] ME MUCHA[s] [re] [lta] [rcvr] OS QUE LO[s] SUYOS [r] ES
+c1.11  HAUI [ce] [fars] [e] DO YO [re] «TT» [rao] QUE «LIO» NO «SAG» [foo] [e] CON
+c1.12  EL [r] OS SI SE DE OCCORIE [oc] ENBIA[r] [o] NO NI DE LA
+c1.13  [for] [xa] COMO SI SE [rao] [aoo] «NIG» [o] [po] [l] OS LO[s]
+c1.14  EMBAXA DO [r] ES QUE [fve] «LO» EN QUE [ahabo] [ra] VUESTRA MAGESTAD LO
+c1.15  HAUI [c] [a] [xoo] [r] DA DO [r] DE [baoo] [bera] DO CON LO[s] OTRO «YO»
+c1.16  PRINCIPE[s] SU[r] CON [le] DE [ra] DO[s] [ra] CON [og] OS QUE [so] LO [r] ES
+c1.17  [ro] [xaroo] [e] [rvao] SI [e] SE [c] EL [r] OS TAMBIEN ENBIA[r] [pvta]
+c1.18  [erac] CON [le] DE [rc] DO[s] [r] ESTO [erc] [a] «YEB» [co] [xvc]
+c1.19  DE [xoo] DO[s] [r] POR CON SE [rvc] [xaoon] DE ITALIA QUE LO[s]
+c1.20  «XIM» NO SE EN ALLI [el] [r] [raooac] MAS POR EL [ro] PUES [ra]
+c1.21  [baooae] QUE [po] DO[s] [erae] CON [le] DE [rc] DO[s] [r] DE
+c1.22  UN [c] [xao] [s] [xa] VOLUNTAD PARA LA CON SE [rvc] [xaooe] DE ITALIA
+c1.23  [r] QUE ESTO HA(S) [raoo] [c] [xeaoo] [r] [peeaar] [c] SUYOS [c] [rooe]
+c1.24  [eao] [r] [a] LO QUE SE [r] ES [pe] DI[c] PUES ES [co] [ge] [raooae] LA
+c1.25  PARTE MAS SE [gvrc] [po] [xar] [on] TIEMPO PARECIA CON SU [ar] [par]
+c1.26  [r] [r] ES [pon] DE [r] DESPUES ME HA(S) [e] [r] ES [poe] DI DO QUE EL [r]
+c1.27  OS [paoee] EN DI [le] [ree] [xao] [as] CON SUYOS[s] DE
+c1.28  [pages] DE DINERO[s] QUE [cv] DA [e] MUCHO QUE SI ENBIA[r] [ooae] PERSONA
+c1.29  SU[r] [c] [orc] [fve] «LO» [e] EMBAXA DO[r] [o] «ZUO» [raoo] QUE [re]
+c1.30  DE [per] [eaooae] [preso] [r] ALLI[s] [araoo] [c] MAS [pr] ES [po]
+c1.31  «RIC» QUE OTRO [r] QUE [a] SI POR ESTO COMO POR LA[s] [razo] [e] ES QUE [rc]
+c1.32  ME HAUI [ce] DICHO NO [po] ESTA [c] ENBIA[r] PERSONA QUE [r] ES [pesc]
+c1.33  [ro] [c] NO [po] DE [r] [sa] [pao] [s] [laze] [r] [a] LO QUE DE PARTE DE
+c1.34  VUESTRA MAGESTAD [r] ES [pe] DI[c] QUE EL [r] OS [ro] [pxar] [ae] QUE ESTA NEGOCIA
+c1.35  [xao] [on] SE DE [s] [pac] [re] BIEN [r] QUE SE [pc] QUE [so] [n] CON
+c1.36  [fe] DE [rc] DO[s] CON VUESTRA MAGESTAD [roao] [a] LO QUE [pao] [rar] [on]
+c1.37  AHUN NO LO DI[z] EN [r] CON ESTO NO ALLI [e] DE [re] «TT» [rao]
+c1.38  [xar] [r] ES POR QUE NO [c] [prove] ALLI [c] SI NO QUE LO
+c1.39  ES [lrao] OCCORIE [or] «MO» [c] [a] VUESTRA MAGESTAD [c] MI [o] [pao] NI [on]
+c1.40  EL [r] OS [pe] [x] EN QUE SI ENBIA[r] [ae] PERSONA [fve] [rce] [lor]
+c1.41  [la] DO[s] [a] CON [prao] [bvr] [r] EN LA [cos] [pe] DE LO QUE
+c1.42  [a] SUYOS [c] SE [ro] OCCORIE [oer] [e] DE [gxar] [r] POR [e] CON [o] MI [r]
+c1.43  SE [xrb] [c] LO[s] [e] SUYOS[s] [e] [e] YO [rc] HA(S) DI[c][s] QUE
+c1.44  ES [lrao] OCCORIE [o] [a] VUESTRA MAGESTAD [pe] [eao] [c] POR [xaoe] [r] [po] QUE
+c1.45  NO QUE [r] [raoae] CON [xrao] [bvr] [r] EN LA [cos] [pe] [llxoo]

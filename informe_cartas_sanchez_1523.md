@@ -11,8 +11,37 @@ Estudio histórico y lingüístico de dos cartas del embajador de Carlos V en Ve
 ## Las cartas
 
 - **Carta 1.** Venecia, 1 de septiembre. Cuatro imágenes: f. 1r (cuatro renglones en claro y 20 de cifra), f. 1v (25 renglones de cifra y después texto en claro), f. 2r (texto en claro, fecha y firma) y el sobrescrito.
-  - **El año, en duda.** La nota de archivo del f. 1r dice «1523» y la ficha de la BNE, 1524. El texto en claro del f. 1v habla de la muerte de la reina de Francia y del duque de Borbón. La reina Claudia murió en julio de 1524, lo que apuntaría a 1524 (inferido). La fecha escrita al final no se ha mirado aún a tamaño completo.
+  - **El año es 1524, no 1523.** La fecha del f. 2r dice «setiembre de [mil quinientos] xxiiij» (vista ampliada; la última cifra se lee iiij). El texto en claro lo confirma: la muerte de la reina de Francia (Claudia murió en julio de 1524), «los aparejos que su rey había hecho ya contra el ejército de V. Md. y de monsieur de Borbón» (Borbón entró en Provenza en el verano de 1524) y la «restitución» que se negociaba con Venecia para el infante don Fernando. La nota de archivo «1523» del f. 1r está equivocada; la ficha de la BNE acierta (inferido con fuerza).
 - **Carta 2.** Venecia, 6 de mayo de 1524, cinco imágenes. Sin mirar.
+
+## Lo que dice la carta 1 (lectura provisional, 2026-12-27)
+
+**El texto en claro** (transcrito en `resultados/claro_carta1.txt`):
+- Abre así: el embajador en Génova escribe que el emperador, por cartas del 18 de julio, le manda ir a los suizos. El virrey de Nápoles escribe, el 15 de agosto, que Lope de Soria saldrá esa semana para Suiza. «Me pareció», y ahí empieza la cifra.
+- **Tras la cifra, en el f. 1v:** el embajador de Francia fue a anunciar a la Señoría, vestido de luto, la muerte de la reina, y habló de los preparativos de su rey contra el ejército imperial y de Borbón.
+- **En el f. 2r:**
+  - el virrey le ha dado el dinero que Venecia prestó para pagar a los alemanes;
+  - Sánchez negocia que se entregue al procurador del infante, a cuenta de la restitución;
+  - ha llegado el obispo de Gurk, embajador del infante, camino de Roma para dar la obediencia al papa.
+
+**La cifra** (`resultados/lectura_provisional_carta1.txt`, aplicación mecánica, sin revisar).
+- **Lo que se ve, solo con los códigos:**
+  - «los de esta república»;
+  - «voluntad para la conservación de Italia», dos veces;
+  - «dinero … que si enviar persona»;
+  - «por esto como por la razón»;
+  - «lo que de parte de V. Md. les pedí: que ellos …»;
+  - «que esta negociación se despache bien»;
+  - «que son confederados con V. Md.»;
+  - «ahun no lo dizen».
+- **El tema probable** (inferido): Sánchez cuenta a Carlos V cómo pidió a Venecia que, como confederada, contribuyera con dinero o enviara persona a los suizos para la defensa de Italia, y qué le respondieron.
+- **Un aviso:** el código `gim`, que la clave de 1522 da como «suyos», aquí es casi seguro **«suyços»** (los suizos), como en el claro. Es un caso claro de que la misma etiqueta puede valer otra cosa en una carta posterior.
+- **Lo que falta para leerla seguida.** La v1 junta en «g» tres signos de la mano de Sánchez:
+  - la g con lazo a la derecha, *r*;
+  - la g de rabo recto, *l*: «el·l·os» = *ellos*, «l·es pedí»;
+  - probablemente la conjunción *y*.
+
+  Y en «z» junta *c* y *a*. Hay que mirarlos uno a uno, ampliados, en una transcripción v2.
 
 ## Pruebas
 
