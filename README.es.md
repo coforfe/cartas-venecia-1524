@@ -50,6 +50,8 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe las cartas</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Beauregard_-_Charles_of_Bourbon.jpg"><img src="docs/img/retratos/1524_duque_de_borbon.jpg" width="110" alt="Retrato de Duque de Borbón"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_III_de_Borb%C3%B3n">Duque de Borbón</a></b><br>pasado al Emperador</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Hans_Bocksberger_(I)_-_Emperor_Ferdinand_I_-_WGA02326.jpg"><img src="docs/img/retratos/1524_fernando_de_austria.jpg" width="110" alt="Retrato de Don Fernando"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Fernando_I_del_Sacro_Imperio_Romano_Germ%C3%A1nico">Don Fernando</a></b><br>hermano del Emperador</sub></td>
 </tr>
 </table>
 
@@ -64,6 +66,8 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
 
 - **Carlos V:** atribuido a Tiziano, 1548. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_%281500%E2%80%931558%29,_formerly_attributed_to_Titian_%28Alte_Pinakothek,_Munich%29.jpg)
+- **Duque de Borbón:** anónimo francés, siglo XVI; castillo de Beauregard. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Beauregard_-_Charles_of_Bourbon.jpg)
+- **Don Fernando:** Hans Bocksberger el Viejo, siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hans_Bocksberger_%28I%29_-_Emperor_Ferdinand_I_-_WGA02326.jpg)
 
 </details>
 

@@ -50,6 +50,8 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 <table align="center">
 <tr>
 <td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>recipient</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Beauregard_-_Charles_of_Bourbon.jpg"><img src="docs/img/retratos/1524_duque_de_borbon.jpg" width="110" alt="Portrait of Duke of Bourbon"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon">Duke of Bourbon</a></b><br>gone over to the Emperor</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Hans_Bocksberger_(I)_-_Emperor_Ferdinand_I_-_WGA02326.jpg"><img src="docs/img/retratos/1524_fernando_de_austria.jpg" width="110" alt="Portrait of Ferdinand of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Ferdinand_I,_Holy_Roman_Emperor">Ferdinand of Austria</a></b><br>the Emperor's brother</sub></td>
 </tr>
 </table>
 
@@ -64,6 +66,8 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
 
 - **Charles V:** attributed to Titian, 1548. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_%281500%E2%80%931558%29,_formerly_attributed_to_Titian_%28Alte_Pinakothek,_Munich%29.jpg)
+- **Duke of Bourbon:** anonymous French painter, 16th century; Château de Beauregard. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Beauregard_-_Charles_of_Bourbon.jpg)
+- **Ferdinand of Austria:** Hans Bocksberger the Elder, 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hans_Bocksberger_%28I%29_-_Emperor_Ferdinand_I_-_WGA02326.jpg)
 
 </details>
 
