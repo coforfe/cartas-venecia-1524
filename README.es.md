@@ -160,6 +160,16 @@ The 1522 key, unchanged, reproduces that decipherment.
 
 ## Cambios recientes y conclusiones
 
+### La carta 1, copiada otra vez por la forma de cada «g» · 27 de diciembre de 2026
+
+![Dos trozos de la carta 1 ampliados: arriba, «gim», una g lisa, «xof», una g con lazo y otra g lisa delante de «ta»; abajo, «veg», una g lisa y «mod»](docs/img/carta1_formas_g.jpg)
+
+*Carta 1, f. 1r, renglones 6 y 12, ampliados tres veces. Foto: Biblioteca Nacional de España, MSS/20214/42, CC BY 4.0; recortada y montada.*
+
+- **Lo pidió Cyphersolver.** Se han vuelto a copiar las 146 «g» sueltas con las formas de su tabla. Salen 90 con lazo (*r*), 22 lisas de cola recta (*l*), 20 en forma de 9 (*y*), 7 como la g de los códigos y 7 sin decidir. Está en [`resultados/transcripcion_v2_carta1.txt`](resultados/transcripcion_v2_carta1.txt).
+- **Las formas casan con el sentido.** Las *l* caen donde ya se leía «ellos» y «les»: «lo que de parte de Vuestra Majestad les pedía, que ellos…». Las *y* caen en conjunciones: «y con esto», «y por».
+- **La medida no lo confirma.** Leer cada g por su forma no da un castellano mejor que repartir los mismos valores al azar (p = 0,42). Quien copió las formas conocía ya la lectura. **No es una prueba superada:** hace falta una imagen mayor y otro lector.
+
 ### La clave de 1522 reproduce el descifrado de la época de la carta 2 · 27 de diciembre de 2026
 
 ![Arriba, tres renglones de la cifra de la carta 2 tras «Por cartas del duque de Milán a su embaxador aquí supe»; debajo, separado por una raya roja, el descifrado de la época: «Por cartas del duque de Milán a su embaxador aquí supe que el proveedor de los desta república hazían alguna dificultad…»](docs/img/carta2_cifra_y_claro.jpg)
@@ -176,6 +186,7 @@ The 1522 key, unchanged, reproduces that decipherment.
 |:---:|:---|:---:|:---:|:---:|
 | 1 | ¿Lee la clave de 1522 la carta 1? | Superada | parejas 0,63; cobertura 0,95 | parejas > mejor barajada (0,28); cobertura ≥ 0,60 |
 | 2 | ¿Reproduce el descifrado de la época de la carta 2? | Superada | acuerdo 0,64 | ≥ 0,60 y > mejor barajada (0,36) |
+| — | ¿Mejora la carta 1 al leer cada «g» por su forma? Sin sellar | No se ve | nota −3,096; mediana barajada −3,112; p = 0,42 | — |
 
 Detalle, predicciones selladas y límites de cada prueba en [`informe_cartas_sanchez_1523.md`](informe_cartas_sanchez_1523.md).
 
@@ -194,6 +205,7 @@ Los programas solo leen las transcripciones de estas cartas y el texto del *Quij
 python3 -I analisis/prueba_clave1522.py . comprobar
 python3 -I analisis/prueba_descifrado_epoca_corregida.py . comprobar
 python3 -I analisis/lectura_provisional_v2.py .
+python3 -I analisis/formas_g_v2.py .
 ```
 
 ## Licencia y créditos

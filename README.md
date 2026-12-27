@@ -160,6 +160,16 @@ La clave de 1522, sin cambios, reproduce ese descifrado.
 
 ## Recent changes and conclusions
 
+### Letter 1, copied again by the form of each "g" · 27 December 2026
+
+![Two pieces of letter 1, enlarged: above, "gim", a plain g, "xof", a looped g and another plain g before "ta"; below, "veg", a plain g and "mod"](docs/img/carta1_formas_g.jpg)
+
+*Letter 1, f. 1r, lines 6 and 12, enlarged three times. Image: Biblioteca Nacional de España, MSS/20214/42, CC BY 4.0; cropped and combined.*
+
+- **Cyphersolver asked for it.** The 146 standalone "g" signs were copied again with the forms of its table. They come out as 90 looped (*r*), 22 plain with a straight tail (*l*), 20 shaped like a 9 (*y*), 7 like the g of the codes and 7 undecided. It is in [`resultados/transcripcion_v2_carta1.txt`](resultados/transcripcion_v2_carta1.txt).
+- **The forms agree with the sense.** The *l* forms fall where "ellos" and "les" were already read: "lo que de parte de Vuestra Majestad les pedía, que ellos…". The *y* forms fall on conjunctions: "y con esto", "y por".
+- **The measure does not confirm it.** Reading each g by its form gives no better Spanish than sharing the same values out at random (p = 0.42). The copyist already knew the reading. **It is not a passed test:** a larger image and another reader are needed.
+
 ### The 1522 key reproduces the period decipherment of letter 2 · 27 December 2026
 
 ![At the top, three lines of the cipher of letter 2 after "Por cartas del duque de Milán a su embaxador aquí supe"; below, after a red line, the period decipherment: "Por cartas del duque de Milán a su embaxador aquí supe que el proveedor de los desta república hazían alguna dificultad…"](docs/img/carta2_cifra_y_claro.jpg)
@@ -176,6 +186,7 @@ La clave de 1522, sin cambios, reproduce ese descifrado.
 |:---:|:---|:---:|:---:|:---:|
 | 1 | Does the 1522 key read letter 1? | Passed | pairs 0.63; coverage 0.95 | pairs > best shuffled (0.28); coverage ≥ 0.60 |
 | 2 | Does it reproduce the period decipherment of letter 2? | Passed | agreement 0.64 | ≥ 0.60 and > best shuffled (0.36) |
+| — | Does letter 1 improve when each "g" is read by its form? Not sealed | Not seen | score −3.096; shuffled median −3.112; p = 0.42 | — |
 
 Details, sealed predictions and limits of each test are in [`informe_cartas_sanchez_1523.md`](informe_cartas_sanchez_1523.md) (in Spanish).
 
@@ -194,6 +205,7 @@ The programs only read the transcriptions of these letters and the text of *Don 
 python3 -I analisis/prueba_clave1522.py . comprobar
 python3 -I analisis/prueba_descifrado_epoca_corregida.py . comprobar
 python3 -I analisis/lectura_provisional_v2.py .
+python3 -I analisis/formas_g_v2.py .
 ```
 
 ## Licence and credits
