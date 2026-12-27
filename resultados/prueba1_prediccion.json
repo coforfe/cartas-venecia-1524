@@ -1,0 +1,46 @@
+{
+ "prueba": 1,
+ "fecha": "2026-12-27",
+ "semilla": 20330001,
+ "pregunta": "¿Lee la clave de Sánchez de 1522 (Cyphersolver, sin cambiar nada) la carta 1 de BNE MSS/20214/42, que no se usó para hacerla?",
+ "estado_al_sellar": "sin transcribir: la carta 1 solo se ha visto en el visor (ancho de página y 130 %, primeras líneas), sin copiar ningún signo",
+ "M1": "cobertura: grupos con forma de código que tienen valor en la clave",
+ "M1_umbral": 0.6,
+ "M1_refuta": 0.4,
+ "M2": "fracción de pares de códigos seguidos cuyas palabras aparecen seguidas en el Quijote, frente a 200 claves barajadas",
+ "M2_umbral": "mayor que la mejor de las 200 barajadas",
+ "M2_refuta": "menor o igual que la mediana de las barajadas",
+ "superada_si": "M1 >= 0,60 y M2 > máximo de barajadas",
+ "refutada_si": "M1 < 0,40 o M2 <= mediana de barajadas",
+ "calibracion": {
+  "codigos_en_clave": 215,
+  "huecos_posibles": 850,
+  "positivo_guzman1572": {
+   "grupos": 203,
+   "cobertura": 1.0,
+   "parejas": 0.868,
+   "pares": 38,
+   "barajadas_max": 0.447,
+   "barajadas_mediana": 0.053
+  },
+  "negativo_azar": {
+   "grupos": 600,
+   "cobertura": 0.232,
+   "parejas": 0.033,
+   "pares": 30,
+   "barajadas_max": 0.233,
+   "barajadas_mediana": 0.067
+  }
+ },
+ "sha256": {
+  "analisis/prueba_clave1522.py": "1d0e48fc5c7962317d87d04d4e92d53baefafb13b9b31eea75c7076fb4f41cd7",
+  "datos/raw/cyphersolver_sanchez1522/key_codes.tsv": "faf3c02009ed7d50e111320a4d124b80c2b5e82aa960796b8c519e0130ec36eb",
+  "datos/referencia/pg2000_es_quijote.txt": "8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321",
+  "datos/referencia/control_guzman_1572_entrelineas.txt": "f7c7c0eee776c2489f44a7a0c92ecb2311c789f1ec10636eb5f10a474ee338be",
+  "datos/raw/bne_mss20214_42_carta1.pdf": "b15c07b55e83982b893f184fe06c9b96c04dfe8d1afe9ab0c8ea5ba3c476f2a0"
+ },
+ "limites_previstos": [
+  "un solo lector (Claude), que conoce las etiquetas de la clave al copiar: puede inclinarse a ver códigos conocidos",
+  "con pocas parejas la medida M2 es ruidosa"
+ ]
+}

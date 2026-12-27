@@ -1,0 +1,20 @@
+{
+ "codigos_en_clave": 215,
+ "huecos_posibles": 850,
+ "positivo_guzman1572": {
+  "grupos": 203,
+  "cobertura": 1.0,
+  "parejas": 0.868,
+  "pares": 38,
+  "barajadas_max": 0.447,
+  "barajadas_mediana": 0.053
+ },
+ "negativo_azar": {
+  "grupos": 600,
+  "cobertura": 0.232,
+  "parejas": 0.033,
+  "pares": 30,
+  "barajadas_max": 0.233,
+  "barajadas_mediana": 0.067
+ }
+}
