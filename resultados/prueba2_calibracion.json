@@ -1,0 +1,18 @@
+{
+ "semilla": 20330002,
+ "palabras_epoca": 83,
+ "positivo": {
+  "acuerdo": [
+   1.0,
+   57
+  ],
+  "barajadas_max": 0.5614035087719298,
+  "barajadas_mediana": 0.10526315789473684
+ },
+ "negativo_codigos_al_azar": {
+  "acuerdo": [
+   0.1,
+   200
+  ]
+ }
+}

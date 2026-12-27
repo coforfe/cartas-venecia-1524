@@ -1,0 +1,35 @@
+{
+ "prueba": 2,
+ "fecha": "2026-12-27",
+ "semilla": 20330002,
+ "pregunta": "¿La clave de 1522 de Cyphersolver, sin cambios, lee la cifra de la carta 2 igual que el descifrado de la época del f. 2r?",
+ "M3_minimo": 0.6,
+ "M3_refuta": 0.4,
+ "regla": "Superada si M3 >= 0.60 y M3 > máximo de 200 claves barajadas. Refutada si M3 < 0.40 o M3 <= mediana de las barajadas. Entre medias: no concluyente. M1 y M2 se informan con los umbrales de la prueba 1 (M1 >= 0.60; M2 > máximo de las barajadas).",
+ "limites_esperados": "El descifrado de la época se vio en miniatura antes de sellar y se transcribió antes que la cifra; la transcripción de la cifra la hace el mismo lector, que conoce la clave y el descifrado: puede haber sesgo al leer signos dudosos. Por eso la medida usa solo grupos de código, no letras sueltas.",
+ "calibracion": {
+  "semilla": 20330002,
+  "palabras_epoca": 83,
+  "positivo": {
+   "acuerdo": [
+    1.0,
+    57
+   ],
+   "barajadas_max": 0.5614035087719298,
+   "barajadas_mediana": 0.10526315789473684
+  },
+  "negativo_codigos_al_azar": {
+   "acuerdo": [
+    0.1,
+    200
+   ]
+  }
+ },
+ "sha256": {
+  "analisis/prueba_descifrado_epoca.py": "89ec0e0e19e67ca23ad4b9fff2daf0925fd2388fcd50d8dbd566fdd2fb89970d",
+  "analisis/prueba_clave1522.py": "1d0e48fc5c7962317d87d04d4e92d53baefafb13b9b31eea75c7076fb4f41cd7",
+  "resultados/descifrado_epoca_carta2.txt": "9683bd04487cb2084c0023b4a9eededc73388d81ade9d56e206630c09d4626b6",
+  "datos/raw/cyphersolver_sanchez1522/key_codes.tsv": "faf3c02009ed7d50e111320a4d124b80c2b5e82aa960796b8c519e0130ec36eb",
+  "datos/raw/bne_mss20214_42_carta2.pdf": "ec9aa195521059ad6d9460e884da7a0f61263ff3a452cea640248c9cb2096745"
+ }
+}
