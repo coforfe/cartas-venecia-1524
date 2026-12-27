@@ -44,6 +44,23 @@ Estudio histórico y lingüístico de dos cartas del embajador de Carlos V en Ve
 
   Y en «z» junta *c* y *a*. Hay que mirarlos uno a uno, ampliados, en una transcripción v2.
 
+**Lectura v2, aún parcial (2026-12-27).** Mirando los renglones ampliados a tres veces (`datos/derivados/franjas3/`) se han fijado cuatro signos más. Se apoyan en palabras que salen enteras: con·se·r·v·[a]·c·i·o·n (c1.19), negocia·c·i·o·n (c1.34-35), es·c·r·i·vi a V. Md. (c1.39, c1.44).
+- La *a* con dos trazos oblicuos vale *i*. En la v1 está como «n.#.#».
+- La «d» con lazo vale *c*. En la v1, «o».
+- El supuesto código «ma» seguido de trazos no es un código: es *m* + *i*, «vi».
+- El «9» delante de *r* vale *c*.
+
+Script `analisis/lectura_provisional_v2.py`; resultado en `resultados/lectura_provisional_v2_carta1.txt`.
+
+Con esto, el final de la cifra (c1.31-c1.45) se deja leer a trozos. Es una lectura provisional, no una edición: lo que va entre corchetes es dudoso o está suplido por el sentido. «[y/l]» marca la «g» que aún no se ha separado.
+
+> … que otro [y] que así por esto como por la razón es que … me havía dicho no po[día] … enbiar persona que [l]es … no po[dían] de[xar] … lo que de parte de V. Md. [l]es pedí: que ellos … que esta negociación se despache bien, y que se … que son confederados con V. Md. … lo que pi[dieron] …
+> ahun no lo dizen; y con esto no allí … porque no … proveí allí … sino que lo escrivir[ía] … a V. Md. …
+> … en que si enbiar[a] persona fue … con[tri]buir en la co[s]… de lo que … suyços … escriví a V. Md. … por … que no quer[r]ían con[tri]buir en la co[s]…
+
+- **Lo que parece decir** (inferido): Sánchez pidió a la Señoría, de parte del emperador y como confederada, que enviara persona a los suizos y contribuyera. Le respondieron con reservas, y él escribe que no querrían contribuir.
+- **Lo que falta:** separar en cada renglón las tres «g» y las dos «z» mirando el signo. Las imágenes del PDF (unos 1.000 píxeles por página) limitan lo que se puede asegurar.
+
 ## Pruebas
 
 ### Prueba 1 · La clave de 1522 en la carta 1 (2026-12-27)
