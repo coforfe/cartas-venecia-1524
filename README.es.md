@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).**
+**Parte de la serie [Cartas en clave, 1530-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1524).
 
 > **Estado:**
 > - **La clave de 1522 reconstruida por [Cyphersolver](https://github.com/dbourdeau/cyphersolver) lee las dos cartas sin cambios.**
@@ -10,7 +10,7 @@
 > - **Carta 2 (6 de mayo de 1524):** conserva el descifrado de la época, y la clave lo reproduce.
 > - **Falta** que lo revise una persona experta.
 
-**Ir a:** [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -37,6 +37,37 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 
 - **Dos tercios de la cifra de la carta 1.** A esta resolución, la misma «g» parece valer *r*, *l* o *y*, y su valor se ha decidido por el sentido.
 - **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude, que conocía la clave. En la carta 2 había visto ya el descifrado de la época.
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Venecia se había aliado con Carlos V en 1523 para echar a los franceses del ducado de Milán. En la primavera de 1524 el ejército imperial los expulsó de Lombardía. En verano el duque de Borbón, que se había pasado al Emperador, invadió Provenza, y Francisco I preparaba la respuesta.
+
+**Qué preocupaba.** Que Venecia cumpliera lo pactado. En mayo su proveedor, el comisario que acompañaba a sus tropas, no quería pasar de lo que obligaba la alianza; Sánchez consiguió que siguiera adelante «hasta haver enteramente cobrado todas las tierras del estado de Milán», aunque sin entrar en Francia. En septiembre le pidió, de parte del Emperador, que contribuyera con los suizos «para la conservación de Italia». La Señoría contestó que lo había consultado con sus confederados, y no se comprometió. Pocas semanas después Francisco I cruzó los Alpes, y en 1526 Venecia se pasó a su bando.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>recibe las cartas</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **Alonso Sánchez**, embajador de Carlos V en Venecia.
+- *Recibe:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**, emperador y rey de España.
+- *Se menciona a:* la Señoría, el gobierno de Venecia; el **[duque de Borbón](https://es.wikipedia.org/wiki/Carlos_III_de_Borb%C3%B3n)**, condestable de Francia pasado al Emperador; la reina **[Claudia de Francia](https://es.wikipedia.org/wiki/Claudia_de_Francia)**, cuya muerte anunció de luto el embajador francés; el infante **[don Fernando](https://es.wikipedia.org/wiki/Fernando_I_del_Sacro_Imperio_Romano_Germ%C3%A1nico)**, hermano del Emperador, a quien Venecia debía una «restitución»; y «un Balbus, obispo de Gurça», su enviado, probablemente Girolamo Balbi (inferido).
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Carlos V:** atribuido a Tiziano, 1548. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_%281500%E2%80%931558%29,_formerly_attributed_to_Titian_%28Alte_Pinakothek,_Munich%29.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dicen las cartas, en español y en inglés
 
@@ -161,8 +192,9 @@ python3 -I analisis/prueba_descifrado_epoca_corregida.py . comprobar
 python3 -I analisis/lectura_provisional_v2.py .
 ```
 
-## Créditos y licencia
+## Licencia y créditos
 
 - **Fotos:** Biblioteca Nacional de España, MSS/20214/42, CC BY 4.0.
 - **Clave:** Cyphersolver, `targets/sanchez1522`, MIT.
 - **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Cipher letters, 1530-1687](https://github.com/coforfe/cartas-cifradas).**
+**Part of the series [Cipher letters, 1530-1687](https://github.com/coforfe/cartas-cifradas).** It lists all the letters in historical order, with [the context and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1524).
 
 > **Status:**
 > - **The 1522 key reconstructed by [Cyphersolver](https://github.com/dbourdeau/cyphersolver) reads both letters unchanged.**
@@ -10,7 +10,7 @@
 > - **Letter 2 (6 May 1524):** it keeps its period decipherment, and the key reproduces it.
 > - **Still needed:** a review by an expert.
 
-**Go to:** [What they say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
+**Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
@@ -37,6 +37,37 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 
 - **Two thirds of the cipher of letter 1.** At this resolution the same "g" seems to stand for *r*, *l* or *y*, and its value was decided from the sense.
 - **How many errors the transcription has.** It was made by a single reader, a Claude model, who knew the key. For letter 2 the reader had already seen the period decipherment.
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** Venice had allied with Charles V in 1523 to drive the French out of the Duchy of Milan. In the spring of 1524 the imperial army expelled them from Lombardy. In the summer the Duke of Bourbon, who had gone over to the Emperor, invaded Provence, and Francis I was preparing his answer.
+
+**What was worrying them.** That Venice should keep its side of the bargain. In May its *provveditore*, the commissioner who went with its troops, would not go beyond what the alliance required; Sánchez got him to go on “until the whole State of Milan had been recovered”, though not into France. In September he asked the Signoria, on the Emperor's behalf, to contribute with the Swiss “for the preservation of Italy”. It answered that it had consulted its confederates, and did not commit. A few weeks later Francis I crossed the Alps, and in 1526 Venice changed sides.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* **Alonso Sánchez**, Charles V's ambassador in Venice.
+- *Recipient:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**, Emperor and King of Spain.
+- *Mentioned:* the Signoria, the government of Venice; the **[Duke of Bourbon](https://en.wikipedia.org/wiki/Charles_III,_Duke_of_Bourbon)**, Constable of France gone over to the Emperor; Queen **[Claude of France](https://en.wikipedia.org/wiki/Claude_of_France)**, whose death the French ambassador announced in mourning; the Infante **[Ferdinand](https://en.wikipedia.org/wiki/Ferdinand_I,_Holy_Roman_Emperor)**, the Emperor's brother, to whom Venice owed a “restitution”; and “un Balbus, obispo de Gurça”, his envoy, probably Girolamo Balbi (inferred).
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Charles V:** attributed to Titian, 1548. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_%281500%E2%80%931558%29,_formerly_attributed_to_Titian_%28Alte_Pinakothek,_Munich%29.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What the letters say, in Spanish and English
 
@@ -161,8 +192,9 @@ python3 -I analisis/prueba_descifrado_epoca_corregida.py . comprobar
 python3 -I analisis/lectura_provisional_v2.py .
 ```
 
-## Credits and licence
+## Licence and credits
 
 - **Photos:** Biblioteca Nacional de España, MSS/20214/42, CC BY 4.0.
 - **Key:** Cyphersolver, `targets/sanchez1522`, MIT.
 - **This work:** the code is under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
