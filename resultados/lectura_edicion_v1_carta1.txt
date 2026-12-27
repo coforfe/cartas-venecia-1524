@@ -1,0 +1,59 @@
+# Lectura de edición v1 de la cifra de la carta 1 (Alonso Sánchez a Carlos V, Venecia, 1 de septiembre de 1524). 2026-12-27.
+# Parte de resultados/lectura_provisional_v2_carta1.txt (clave de 1522 de Cyphersolver sin cambios + valores de signo revisados).
+#
+# Lo comprobado al ampliar a 5x los renglones 1 y 2 (scratchpad, no guardado): a esta resolución (unos 1.000 px por página)
+# todas las «g» de la mano de Sánchez parecen un mismo signo, una g con un lazo encima, hacia la derecha. No se separan a la vista.
+# Por eso su valor se decide aquí por el sentido, palabra por palabra. Es una decisión de edición (inferido), no una prueba:
+#   g = r  en la mayoría: embaxado-r-es, conse-r-vacion, -r-azones, -r-espondido, enbia-r;
+#   g = l  en el·l·os (c1.12, c1.26, c1.34) y l·es pedí (c1.24, c1.34);
+#   g = y  sola entre códigos: «y con esto» (c1.37) y otras donde lo pide el sentido.
+#   z = a  en devi·a, havi·a acordado, confede·r·a·dos, conserv·a·cion, pedi·a; puede ser c en otros sitios (no decidido).
+# Notación: texto seguro por códigos o por la regla anterior, en minúsculas normales; [..] = suplido o dudoso;
+# {..} = fragmento de letras sueltas sin leer, tal como sale; … = trozo que no se entiende.
+# Las tres primeras agrupaciones de c1.01 (pa po re) se toman como nulas.
+
+c1.01  que {ri r a ca} los de esta república que po[dría] …
+c1.02  … en prometí … de enbiar per[so]na … su … al con…
+c1.03  … en … se … en con… e
+c1.04  … que se devía … mucho de no enbiar …
+c1.05  … los embaxadores que se … más en …
+c1.06  a los suyços y dar[l]es más … de la que
+c1.07  … de más de ser … dido … do lo
+c1.08  que en el [ti]empo se … se [ha] platicado … no …
+c1.09  diendo … se dellos con …
+c1.10  … me muchas … os que los suyços les
+c1.11  havía … do yo … que … no … con
+c1.12  ellos si se devía enbiar o no, ni de la
+c1.13  for[ma] como si se … los
+c1.14  embaxadores que fue … en que a hablar a V. Md. lo
+c1.15  havía acordado [y] de[li]berado con los otros
+c1.16  príncipes sus confederados y con … os que so[lo] les
+c1.17  … si … el[l]os también enbiar …
+c1.18  … confederados y esto …
+c1.19  de … dos por conservación de Italia que los
+c1.20  … no se en allí … más por el … pues …
+c1.21  … que … confederados de
+c1.22  un … voluntad para la conservación de Italia
+c1.23  y que esto ha … suyços …
+c1.24  … a lo que se les pedía, pues es … la
+c1.25  parte más se … tiempo parecía con su …
+c1.26  … respondió de[l]; después me han … respondido que ellos
+c1.27  … en … con suyços de
+c1.28  … de dineros que … da e mucho que si enbiar … persona
+c1.29  su … fue … embaxador … que …
+c1.30  de … preso … allí … más … es …
+c1.31  … que otro y que así por esto como por las razones que ya
+c1.32  me havían dicho no po[día] esta[r] enbiar persona que les pesa
+c1.33  … no po[día] de[x]ar … a lo que de parte de
+c1.34  V. Md. les pedía, que ellos … que esta negociación
+c1.35  se despa[ch]e bien y que se … que son con-
+c1.36  federados con V. Md. … a lo que pidieron
+c1.37  ahun no lo dizen, y con esto no allí e de …
+c1.38  …les porque no … proveí allí … sino que lo
+c1.39  escrivir[e]mos … a V. Md. … mi … ni …
+c1.40  ellos pe… en que si enbiar[a] persona fue …
+c1.41  … dos a con[tri]buir en la co[s]… de lo que
+c1.42  a suyços … se … de … por … con … mi …
+c1.43  se … los … suyços … yo … ha dichos que
+c1.44  escriví a V. Md. … por … que
+c1.45  no que[r]rían con[tri]buir en la co[s]…

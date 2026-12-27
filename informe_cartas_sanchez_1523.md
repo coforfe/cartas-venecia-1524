@@ -7,7 +7,8 @@ Estudio histórico y lingüístico de dos cartas del embajador de Carlos V en Ve
 - **La clave de Sánchez de 1522, reconstruida por Cyphersolver, lee la carta 1 sin cambiar nada** (prueba 1, superada). Esta carta no se usó para hacer la clave.
 - Los grupos de código ya dan castellano seguido. Las letras sueltas todavía no, porque la transcripción v1 junta signos parecidos (por ejemplo, la «g» de *r* y la de *l*).
 - La carta 1 es del 1 de septiembre de **1524** (fecha del f. 2r y contenido del claro). Texto en claro transcrito; lectura provisional de la cifra hecha.
-- Falta: la transcripción v2 que separe esos signos; la lectura seguida; la carta 2 (6 de mayo de 1524).
+- Lectura de edición v1 de la cifra: unos quince renglones de 45 seguros; las «g» no se separan a la vista con estas fotos, se decide por el sentido.
+- Falta: la carta 2 (6 de mayo de 1524); mejorar el resto de la carta 1 (mejores imágenes o una persona experta).
 
 ## Las cartas
 
@@ -60,6 +61,30 @@ Con esto, el final de la cifra (c1.31-c1.45) se deja leer a trozos. Es una lectu
 
 - **Lo que parece decir** (inferido): Sánchez pidió a la Señoría, de parte del emperador y como confederada, que enviara persona a los suizos y contribuyera. Le respondieron con reservas, y él escribe que no querrían contribuir.
 - **Lo que falta:** separar en cada renglón las tres «g» y las dos «z» mirando el signo. Las imágenes del PDF (unos 1.000 píxeles por página) limitan lo que se puede asegurar.
+
+**Lectura de edición v1 (2026-12-27)** (`resultados/lectura_edicion_v1_carta1.txt`; ayuda en `analisis/candidatos_v2.py` → `resultados/candidatos_v2_carta1.txt`).
+- **Comprobado:** ampliadas a cinco veces, todas las «g» parecen el mismo signo, una g con un lazo encima hacia la derecha. A esta resolución no se pueden separar a la vista. La transcripción v2 «signo a signo» que se buscaba no es posible con estas fotos.
+- **Decisión de edición** (inferido): el valor de cada «g» se fija por el sentido.
+  - *r* casi siempre: embaxado·r·es, conse·r·vación, ·r·azones, ·r·espondido.
+  - *l* en el·l·os y en l·es pedía.
+  - *y*, conjunción, cuando va sola: «y con esto».
+  - La «z» vale *a* donde se ha podido comprobar: devi·a, havi·a acordado, confede·r·a·dos, pedi·a.
+- **Lo que se lee con seguridad razonable:** unos quince renglones de 45. Ejemplos:
+  - «ellos si se devía enbiar o no»;
+  - «lo havía acordado y deliberado con los otros príncipes sus confederados»;
+  - «por conservación de Italia»;
+  - «a lo que de parte de V. Md. les pedía, que ellos … que esta negociación se despache bien y que … son confederados con V. Md.»;
+  - «ahun no lo dizen, y con esto»;
+  - «escriví a V. Md.»;
+  - «no querrían contribuir».
+- **El sentido general** (inferido): Sánchez cuenta a Carlos V su gestión ante la Señoría:
+  - si Venecia debía enviar persona a los suizos;
+  - la respuesta de que lo habían consultado con los otros príncipes confederados;
+  - lo que él les pidió en nombre del emperador «para la conservación de Italia»;
+  - que no se decidían a contribuir.
+
+  Cuadra con el claro que precede: las cartas del 18 de julio y la misión de Lope de Soria a Suiza.
+- **El resto, unos 30 renglones, está a trozos.** Mejorarlo exige mejores imágenes o una persona que conozca esta mano. La BNE da unos 1.000 px por página; el visor podría tener más, pero sería otra descarga y necesita permiso.
 
 ## Pruebas
 
