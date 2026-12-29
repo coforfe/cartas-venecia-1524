@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It lists all the letters in historical order, with [the context and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1524).
+**Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It lists all the letters in historical order, with [the context and people of this one](https://github.com/coforfe/cartas-cifradas#carta-1524).
 
 > **Status:**
 > - **The 1522 key reconstructed by [Cyphersolver](https://github.com/dbourdeau/cyphersolver) reads both letters unchanged.**
